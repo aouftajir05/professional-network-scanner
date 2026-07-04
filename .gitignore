@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Logs
+logs/*.log
+
+# Exports
+exports/*.csv
+exports/*.json
+
+# User-generated app data (should not be committed)
+settings.json
+history.json
+
+# VS Code
+.vscode/
+
+# Python cache
+*.pyc
+
+# OS Files
+.DS_Store
+Thumbs.db
