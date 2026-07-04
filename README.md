@@ -19,16 +19,16 @@ A desktop network scanning tool built with Python and [CustomTkinter](https://gi
 ## Screenshots
 
 ### Network Scan
-![Network Scan](docs/screenshot-scan.png)
+[Network Scan](docs/screenshot-scan.png)
 
 ### Dashboard
-![Dashboard](docs/screenshot-dashboard.png)
+[Dashboard](docs/screenshot-dashboard.png)
 
 ### Export Results
-![Export Results](docs/screenshot-export.png)
+[Export Results](docs/screenshot-export.png)
 
 ### Settings
-![Settings](docs/screenshot-settings.png)
+[Settings](docs/screenshot-settings.png)
 
 ## Getting Started
 
